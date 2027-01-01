@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset in your research, please cite the accompanying paper."
+type: dataset
+title: "Presidente Prudente Weather Radar Dataset"
+authors:
+  - family-names: "Papa"
+    given-names: "João Paulo"
+  - family-names: "Manesco"
+    given-names: "João Renato Ribeiro"
+  - family-names: "da Costa"
+    given-names: "Kelton Augusto Pontara"
+preferred-citation:
+  type: unpublished
+  title: "Self-Supervised Weather Radar Image Super-Resolution via Dynamically Sparse Restricted Boltzmann Machines"
+  authors:
+    - family-names: "Papa"
+      given-names: "João Paulo"
+    - family-names: "Manesco"
+      given-names: "João Renato Ribeiro"
+    - family-names: "da Costa"
+      given-names: "Kelton Augusto Pontara"
+  year: 2027
+  notes: "Manuscript"
